@@ -1,9 +1,9 @@
 [project]
 name = "airplane_booking"
 authors = [
-    { name = "udit", email = "uditsaurabh747@gmail.com"}
+    { name = "airplane booking", email = "uditsaurabh747@gmail.com"}
 ]
-description = "airplane booking app"
+description = "airplane booking"
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]

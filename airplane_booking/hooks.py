@@ -1,7 +1,7 @@
 app_name = "airplane_booking"
 app_title = "Airplane Booking"
-app_publisher = "udit"
-app_description = "airplane booking app"
+app_publisher = "airplane booking"
+app_description = "airplane booking"
 app_email = "uditsaurabh747@gmail.com"
 app_license = "mit"
 

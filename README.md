@@ -1,6 +1,6 @@
 ### Airplane Booking
 
-airplane booking app
+airplane booking
 
 ### Installation
 
